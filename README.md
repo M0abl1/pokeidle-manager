@@ -1,4 +1,5 @@
 # PokeIdle Manager — versão local
+
 [![Testes](https://github.com/M0abl1/pokeidle-manager/actions/workflows/tests.yml/badge.svg)](https://github.com/M0abl1/pokeidle-manager/actions/workflows/tests.yml)
 
 Painel PokeIdle Manager e até quatro contas do jogo rodando **somente neste computador**. Não há servidor remoto, tela remota, agente ou extensão: o painel sobe dentro do próprio aplicativo em `127.0.0.1`, com um token novo a cada abertura.
